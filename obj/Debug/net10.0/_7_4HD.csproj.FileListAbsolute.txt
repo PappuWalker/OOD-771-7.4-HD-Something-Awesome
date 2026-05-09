@@ -1,0 +1,14 @@
+C:\Users\pappu\Documents\Code\7.4HD\bin\Debug\net10.0\_7_4HD.exe
+C:\Users\pappu\Documents\Code\7.4HD\bin\Debug\net10.0\_7_4HD.deps.json
+C:\Users\pappu\Documents\Code\7.4HD\bin\Debug\net10.0\_7_4HD.runtimeconfig.json
+C:\Users\pappu\Documents\Code\7.4HD\bin\Debug\net10.0\_7_4HD.dll
+C:\Users\pappu\Documents\Code\7.4HD\bin\Debug\net10.0\_7_4HD.pdb
+C:\Users\pappu\Documents\Code\7.4HD\obj\Debug\net10.0\_7_4HD.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pappu\Documents\Code\7.4HD\obj\Debug\net10.0\_7_4HD.AssemblyInfoInputs.cache
+C:\Users\pappu\Documents\Code\7.4HD\obj\Debug\net10.0\_7_4HD.AssemblyInfo.cs
+C:\Users\pappu\Documents\Code\7.4HD\obj\Debug\net10.0\_7_4HD.csproj.CoreCompileInputs.cache
+C:\Users\pappu\Documents\Code\7.4HD\obj\Debug\net10.0\_7_4HD.dll
+C:\Users\pappu\Documents\Code\7.4HD\obj\Debug\net10.0\refint\_7_4HD.dll
+C:\Users\pappu\Documents\Code\7.4HD\obj\Debug\net10.0\_7_4HD.pdb
+C:\Users\pappu\Documents\Code\7.4HD\obj\Debug\net10.0\_7_4HD.genruntimeconfig.cache
+C:\Users\pappu\Documents\Code\7.4HD\obj\Debug\net10.0\ref\_7_4HD.dll
